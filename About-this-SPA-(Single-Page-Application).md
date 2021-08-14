@@ -1,3 +1,5 @@
+### View the site here: https://discord-clone-c2da5.web.app/
+
 ### Technologies used:
 - [React JS](https://reactjs.org/) for the frontend
 - [Firebase](https://firebase.google.com/) for hosting and for database access
